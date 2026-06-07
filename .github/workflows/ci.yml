@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify Python syntax
+        run: python -m py_compile "python - generador de CSV v7.py"
+
+      - name: Prepare CI paths
+        run: |
+          mkdir -p output
+          cat > inputFiles/paths.ci.csv << 'EOF'
+          StructurePath,OutputPath,ExplodeCompoundAttribute,keyPrefix
+          inputFiles/input PPs.csv,output/output PPs.csv,false,
+          inputFiles/input Steps.csv,output/output Steps.csv,false,
+          inputFiles/input PP Views.csv,output/output PP Views.csv,true,PerfilParticipante_RecordNumber_c
+          inputFiles/input Atributos.csv,output/output Atributos.csv,false,
+          EOF
+
+      - name: Run CSV generator
+        env:
+          INPUT_CSV: inputFiles/paths.ci.csv
+        run: python "python - generador de CSV v7.py"
+
+      - name: Verify outputs were created
+        run: |
+          test -f "output/output PPs.csv"
+          test -f "output/output Steps.csv"
+          test -f "output/output PP Views.csv"
+          test -f "output/output Atributos.csv"

@@ -1,10 +1,14 @@
+import os
 import xml.etree.ElementTree as ET
 import csv
 import re
+from pathlib import Path
 
 # --- CONFIG ---
-XML_FILE = "C:/Users/Administrador/Documents/XML Parser/process.xml"
-INPUT_CSV = "C:/Users/Administrador/Documents/XML Parser/paths2.csv"
+ROOT = Path(__file__).resolve().parent
+INPUT_DIR = ROOT / "inputFiles"
+XML_FILE = str(INPUT_DIR / "process.xml")
+INPUT_CSV = os.environ.get("INPUT_CSV", str(INPUT_DIR / "paths.csv"))
 
 # =========================================================
 # HELPERS
