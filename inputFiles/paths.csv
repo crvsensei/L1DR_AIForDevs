@@ -1,4 +1,6 @@
 StructurePath,OutputPath,ExplodeCompoundAttribute,keyPrefix
+# Configuracion rama BASE - incluye acciones
+inputFiles/input acciones.csv,output/output acciones.csv,false,
 inputFiles/input PPs.csv,output/output PPs.csv,false,
 inputFiles/input Steps.csv,output/output Steps.csv,false,
 inputFiles/input PP Views.csv,output/output PP Views.csv,true,PerfilParticipante_RecordNumber_c
