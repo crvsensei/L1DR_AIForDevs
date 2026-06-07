@@ -1,0 +1,9 @@
+﻿Ruta,Nodo,NombreColumna,Información,Tipo,Ejemplo,Línea,EsRepetible,EsRaiz,ExplodeCompoundAttribute,Default
+bm_cm_process/_children/,bm_cm_step,a,Contiene toda la información de un paso,Contenedor,,,true,true,false, 
+bm_cm_process/_children/bm_cm_step/,_children,c,,Contenedor,,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/,bm_cm_pp,d,Contiene datos de perfiles de participante,Contenedor,,1056538,true,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,id,RecordNumber,Id de perfil de participante,Número,62566342,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,step_id,Paso_RecordNumber_c,id de paso,Número,37694203,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,name,e,Contiene lista de traducciones de perfil de participante,Contenedor,,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/name/,en,RecordName,Nombre de pp en inglés,Texto,<![CDATA[Copy Of Administrador]]>,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/name/,es,NombrePerfilEspaniol_c,Nombre de pp en español,Texto,<![CDATA[Administrador]]>,,false,false,false, 

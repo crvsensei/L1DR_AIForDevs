@@ -1,0 +1,9 @@
+﻿Ruta,Nodo,NombreColumna,Información,Tipo,EsRepetible,EsRaiz,ExplodeCompoundAttribute,Default
+bm_cm_process/_children/,bm_cm_step,a,Contiene toda la información de un paso,Contenedor,true,true,false, 
+bm_cm_process/_children/bm_cm_step/,_children,c,,Contenedor,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/,bm_cm_pp,d,Contiene datos de perfiles de participante,Contenedor,true,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,id,PerfilParticipante_RecordNumber_c,Id de perfil de participante,Número,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,step_id,Paso_RecordNumber_c,id de paso,Número,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,name,e,Contiene lista de traducciones de perfil de participante,Contenedor,false,false,false, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,pp_views,PPViews_c,Listado de las vistas del perfil de participante,Texto,false,false,true, 
+bm_cm_process/_children/bm_cm_step/_children/bm_cm_pp/,guid,RecordName,,Texto,false,false,false, 

@@ -1,0 +1,9 @@
+﻿Ruta,Nodo,NombreColumna,Información,Tipo,Ejemplo,Línea,EsRepetible,EsRaiz,ExplodeCompoundAttribute,Default
+bm_cm_process/,_children,0,,Contenedor,,,false,true,false, 
+bm_cm_process/_children/,bm_cm_step,a,Contiene toda la información de un paso,Contenedor,,,true,false,false, 
+bm_cm_process/_children/bm_cm_step/,id,RecordNumber,ID del paso específico,Número,37694203,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/,name,b,Contiene lista de nombres en distintos idiomas,Contenedor,,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/name/,es,NombreEspanol_c,Nombre de paso en Español,Texto,<![CDATA[Lista para generación de orden]]>,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/name/,en,NombreIngles_c,Nombre de paso en inglés,Texto,<![CDATA[Lista para generación de orden]]>,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/,variable_name,RecordName,Nombre de variable del paso,Texto,<![CDATA[listaGeneracionOrden_c]]>,,false,false,false, 
+bm_cm_process/_children/bm_cm_step/,stage,Etapa_c,"Etapa del paso (QUOTE, ORDER, AGREEMENT)",Texto,<![CDATA[QUOTE]]>,,false,false,false, 

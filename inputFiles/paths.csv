@@ -1,0 +1,5 @@
+﻿StructurePath,OutputPath,ExplodeCompoundAttribute,keyPrefix
+C:/Users/Administrador/Documents/XML Parser/input PPs.csv,C:/Users/Administrador/Documents/XML Parser/output PPs.csv,false,
+C:/Users/Administrador/Documents/XML Parser/input Steps.csv,C:/Users/Administrador/Documents/XML Parser/output Steps.csv,false,
+C:/Users/Administrador/Documents/XML Parser/input PP Views.csv,C:/Users/Administrador/Documents/XML Parser/output PP Views.csv,true,PerfilParticipante_RecordNumber_c
+C:/Users/Administrador/Documents/XML Parser/input Atributos.csv,C:/Users/Administrador/Documents/XML Parser/output Atributos.csv,false,

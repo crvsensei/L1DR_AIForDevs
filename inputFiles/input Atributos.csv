@@ -1,0 +1,12 @@
+﻿Ruta,Nodo,NombreColumna,Información,Tipo,EsRepetible,EsRaiz,ExplodeCompoundAttribute,Default
+bm_cm_process/,_children,a,,Contenedor,false,true,false, 
+bm_cm_process/_children/,bm_cm_document,b,,Contenedor,false,false,false, 
+bm_cm_process/_children/bm_cm_document/,variable_name,Documento_c,,Texto,false,false,false, 
+bm_cm_process/_children/bm_cm_document/,_children,c,,Contenedor,false,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/,bm_cm_attribute,d,Contiene toda la información de un atributo,Contenedor,true,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/bm_cm_attribute/,id,RecordNumber,Id del atributo,Número,false,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/bm_cm_attribute/,type_,Tipo_c,Tipo del atributo,Texto,false,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/bm_cm_attribute/,label,e,"Etiqueta del atributo, con las distintas traducciones",Contenedor,false,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/bm_cm_attribute/label/,en,NombreIngles_c,Nombre en ingles,Texto,false,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/bm_cm_attribute/label/,es,NombreEspaniol_c,Nombre en español,Texto,false,false,false, 
+bm_cm_process/_children/bm_cm_document/_children/bm_cm_attribute/,variable_name,RecordName,Nombre de variable,Texto,false,false,false, 
